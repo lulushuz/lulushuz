@@ -14,10 +14,10 @@
 ### Full-Stack Developer
 
 <samp>
- Let me introduce myself, I'm Alp 'Lulu'. I am 21 y/o.  I am a versatile developer with a deep passion for all aspects of software. I am developing more and more with new ideas and new projects every day<br /><br />
+ Hey, I'm Alp "Lulu," a 21-year-old developer. I genuinely love building software and figuring out how things work. I'm always chasing a new idea, turning it into a real project, and learning as I go.<br /><br />
 
 • You Should Come By [Here](https://discord.gg/luppux) <br />
-• My [Website](https://archey.com.tr/)
+• My [Website](https://lulushu.vercel.app/)
 
 </samp>
 
